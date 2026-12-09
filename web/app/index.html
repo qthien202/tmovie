@@ -42,21 +42,28 @@ window.tm = {
     });
   },
   // `start`: where to resume (s), so hls.js fetches from there instead of from 0 and then seeking.
-  attach(v, raw, start) {
+  // `direct`: skip /hls (it failed for this stream).
+  attach(v, raw, start, direct) {
     this.detach(v);
     const token = v._tok = {};
     const proxied = '/hls?u=' + encodeURIComponent(raw);
     // The library loads while the playlist is checked, not after.
     const lib = this.native(v) ? Promise.resolve() : this.hls();
     // A stream host that hangs shouldn't hang the player: after 8 s the original playlist is tried directly.
-    Promise.all([fetch(proxied, { signal: AbortSignal.timeout(8000) }).then(r => (r.ok ? proxied : raw), () => raw), lib]).then(([url]) => {
+    const pick = direct ? Promise.resolve(raw) : fetch(proxied, { signal: AbortSignal.timeout(8000) }).then(r => (r.ok ? proxied : raw), () => raw);
+    Promise.all([pick, lib]).then(([url]) => {
       if (v._tok !== token) return;
-      if (this.native(v)) { v.src = url; v.play().catch(() => {}); return; }
+      if (this.native(v)) {
+        if (url !== raw) v.addEventListener('error', () => v._tok === token && this.attach(v, raw, v.currentTime > 5 ? v.currentTime : start, true), { once: true });
+        v.src = url; v.play().catch(() => {}); return;
+      }
       // Back buffer capped so a two-hour film doesn't fill the browser's media quota and stall.
       const h = new Hls({ maxBufferLength: 30, backBufferLength: 60, capLevelToPlayerSize: true, startPosition: start > 5 ? start : -1 });
       let tries = 0;
       h.on(Hls.Events.ERROR, (_, d) => {
         if (!d.fatal || v._hls !== h) return;
+        // Some CDNs answer Cloudflare's /hls with 404 for the variant playlists only: play the original instead.
+        if (url !== raw && d.type === Hls.ErrorTypes.NETWORK_ERROR) return this.attach(v, raw, v.currentTime > 5 ? v.currentTime : start, true);
         if (++tries > 4) { h.destroy(); v._hls = null; v.dispatchEvent(new Event('hlsfail')); return; }
         if (d.type === Hls.ErrorTypes.MEDIA_ERROR) return h.recoverMediaError();
         // No playlist yet: ask for it again; otherwise carry on loading segments.
