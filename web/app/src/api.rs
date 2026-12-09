@@ -35,6 +35,7 @@ pub async fn backdrops(slug: &str) -> Vec<String> { api().backdrops(slug.into())
 pub async fn peoples(slug: &str) -> Vec<Person> { api().people(slug.into()).await }
 pub async fn taxonomy(kind: &str) -> Vec<Category> { api().taxonomy(kind == "quoc-gia").await }
 pub async fn hot() -> Option<Hot> { api().hot().await }
+pub async fn gate_open() -> Option<bool> { api().gate_open().await }
 pub async fn home_hero() -> tmovie_core::model::HomeHero { api().home_hero().await }
 
 pub fn plain(html: &str) -> String { tmovie_core::text::plain_text(html.into()) }

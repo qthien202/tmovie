@@ -58,9 +58,10 @@ import kotlinx.coroutines.launch
 @Composable
 fun AccessGate(platform: String, content: @Composable () -> Unit) {
     val unlocked by AccessGate.unlocked.collectAsStateWithLifecycle()
-    LaunchedEffect(Unit) { if (!Account.available) AccessGate.recheck() }
+    val open by AccessGate.open.collectAsStateWithLifecycle()
+    LaunchedEffect(Unit) { AccessGate.refreshOpen(); if (!Account.available) AccessGate.recheck() }
     when {
-        unlocked -> content()
+        unlocked || open -> content()
         Account.available -> GoogleGate(platform)
         else -> AccessGateScreen(platform)
     }

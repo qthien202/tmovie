@@ -127,7 +127,7 @@ impl Nav {
 }
 
 /// Open when the signed-in account is a member (the last answer is used until Firebase replies), or when this
-/// browser was let in by the old form.
+/// browser was let in by the old form, or while the owner has the gate switched off (access.json, last answer kept).
 #[component]
 pub fn App() -> impl IntoView {
     let acct = crate::account::init();
@@ -135,7 +135,9 @@ pub fn App() -> impl IntoView {
     let by_form = RwSignal::new(gate::access().unlocked);
     spawn_local(gate::recheck(by_form));
     let last = store::get::<bool>("tm.member").unwrap_or(false);
-    let unlocked = move || by_form.get() || acct.member.get().unwrap_or(last);
+    let open = RwSignal::new(store::get::<bool>("tm.open").unwrap_or(false));
+    spawn_local(async move { if let Some(o) = api::gate_open().await { store::set("tm.open", &o); open.set(o); } });
+    let unlocked = move || open.get() || by_form.get() || acct.member.get().unwrap_or(last);
     view! {
         <div id="app">
             <Show when=unlocked fallback=move || view! { <Gate /> }>

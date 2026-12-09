@@ -36,10 +36,21 @@ object AccessGate {
     private lateinit var prefs: SharedPreferences
     private val _unlocked = MutableStateFlow(false)
     val unlocked: StateFlow<Boolean> = _unlocked.asStateFlow()
+    private val _open = MutableStateFlow(false)
+    /** The owner switched the gate off (access.json in the repo): every device gets in without approval. */
+    val open: StateFlow<Boolean> = _open.asStateFlow()
 
     fun init(context: Context) {
         prefs = context.getSharedPreferences("access", Context.MODE_PRIVATE)
         _unlocked.value = prefs.getBoolean("unlocked", false)
+        _open.value = prefs.getBoolean("open", false)
+    }
+
+    /** Reads the owner's switch; when it can't be read the last answer stands. */
+    suspend fun refreshOpen() {
+        val on = runCatching { Core.api.gateOpen() }.getOrNull() ?: return
+        prefs.edit().putBoolean("open", on).apply()
+        _open.value = on
     }
 
     /** The email of a request still waiting for approval, else null. */
