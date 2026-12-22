@@ -124,6 +124,7 @@ object Library {
                     val positions = playback.filterKeys { it.startsWith("${e.film.slug}_") }.mapKeys { it.key.removePrefix("${e.film.slug}_") }
                     bySlug[e.film.slug] = (existing ?: WatchRecord(e.film)).copy(
                         episodeName = name,
+                        server = e.server?.toUInt() ?: existing?.server ?: 0u,
                         episodeSlug = existing?.episodeSlug?.takeIf { existing.episodeName == name } ?: name,
                         positions = (existing?.positions.orEmpty()) + positions,
                         updatedAt = e.timestamp.toDouble(),

@@ -62,7 +62,9 @@ fn hide_img(e: &web_sys::Event) {
 pub fn Img(#[prop(into)] src: Signal<String>, #[prop(optional, into)] class: String, #[prop(optional, into)] style: String) -> impl IntoView {
     view! {
         <div class=format!("img-ph {class}") style=style>
-            <img src=move || src.get() alt="" loading="lazy" decoding="async" on:error=move |e| hide_img(&e) />
+            <img src=move || src.get() alt="" loading="lazy" decoding="async" on:error=move |e| hide_img(&e)
+                // A failed image hides itself; when the src changes to one that loads, show it again.
+                on:load=move |e| if let Some(el) = e.target().and_then(|t| t.dyn_into::<web_sys::Element>().ok()) { let _ = el.remove_attribute("style"); } />
         </div>
     }
 }

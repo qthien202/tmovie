@@ -140,8 +140,8 @@ pub fn slugify(name: &str) -> String {
     out.trim_end_matches('-').to_string()
 }
 
-fn entry(film: &Film, episode: Option<&str>, timestamp: f64) -> String {
-    json!({
+fn entry(film: &Film, episode: Option<&str>, server: Option<u32>, timestamp: f64) -> String {
+    json!({ "server": server,
         "slug": film.slug, "name": film.name, "originName": film.origin_name,
         "thumbUrl": film.thumb_url.clone().filter(|t| !t.is_empty()).or_else(|| film.poster_url.clone()),
         "episode": episode, "description": Value::Null, "timestamp": timestamp as i64,
@@ -154,17 +154,17 @@ fn del(path: String) { spawn_local(async move { let _ = wasm_bindgen_futures::Js
 pub fn push_saved(film: &Film, on: bool) {
     let Some(uid) = uid() else { return };
     let path = format!("users/{uid}/favorites/{}", film.slug);
-    if on { put(path, entry(film, None, js_sys::Date::now())) } else { del(path) }
+    if on { put(path, entry(film, None, None, js_sys::Date::now())) } else { del(path) }
 }
 
 /// History + position; at most every 30 s per film unless the episode changed (it's called every 10 s while playing).
 pub fn push_watch(w: &Watch, force: bool) {
     let Some(uid) = uid() else { return };
-    let key = format!("{}|{}", w.film.slug, w.episode_name);
+    let key = format!("{}|{}|{}", w.film.slug, w.server, w.episode_name);
     let last = PUSHED.with(|p| p.borrow().get(&key).copied());
     if !force && last.is_some_and(|t| w.updated_at - t < 30_000.0) { return; }
     PUSHED.with(|p| p.borrow_mut().insert(key, w.updated_at));
-    put(format!("users/{uid}/history/{}", w.film.slug), entry(&w.film, Some(&w.episode_name), w.updated_at));
+    put(format!("users/{uid}/history/{}", w.film.slug), entry(&w.film, Some(&w.episode_name), Some(w.server), w.updated_at));
     if let Some(pos) = w.positions.get(&w.episode_slug) {
         put(format!("users/{uid}/playback/{}_{}", w.film.slug, w.episode_name), json!({ "position": *pos as i64 }).to_string());
     }
@@ -214,7 +214,7 @@ async fn pull(uid: &str) {
         let old = hist.remove(&film.slug).unwrap_or_default();
         let mut all = old.positions.clone();
         all.extend(positions);
-        let w = Watch { film: if old.film.slug.is_empty() { film } else { old.film }, server: old.server, episode: old.episode,
+        let w = Watch { film: if old.film.slug.is_empty() { film } else { old.film }, server: v["server"].as_u64().map_or(old.server, |s| s as u32), episode: old.episode,
             episode_slug: slugify(&ep), episode_name: ep, positions: all, durations: old.durations, updated_at: ts };
         hist.insert(w.film.slug.clone(), w);
     }
