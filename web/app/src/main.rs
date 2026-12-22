@@ -14,6 +14,12 @@ fn main() {
     if let Some(sw) = web_sys::window().map(|w| w.navigator().service_worker()) {
         let _ = sw.register("/sw.js");
     }
+    // tm.clean(playlist): the core's ad filter, for hls.js's playlist loader in index.html.
+    let clean = wasm_bindgen::closure::Closure::<dyn Fn(String) -> Option<String>>::new(tmovie_core::hls::clean_playlist);
+    if let Some(tm) = web_sys::window().and_then(|w| js_sys::Reflect::get(&w, &"tm".into()).ok()) {
+        let _ = js_sys::Reflect::set(&tm, &"clean".into(), clean.as_ref());
+    }
+    clean.forget();
     mount_to_body(ui::App);
 }
 
