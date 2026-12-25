@@ -1,0 +1,1410 @@
+{
+ "source": "netflix-top10-vietnam",
+ "week": "2026-12-20",
+ "updatedAt": "2026-12-25T13:45:29+00:00",
+ "items": [
+  {
+   "rank": 1,
+   "kind": "tv",
+   "title": "Tantara: Limited Series",
+   "film": {
+    "tmdb": {
+     "id": "256726",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 7.8,
+     "vote_count": 15
+    },
+    "imdb": {
+     "id": "tt35685457",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-12-25T20:04:07.000Z"
+    },
+    "_id": "d31c78b9ced3207c248005ba3401c47c",
+    "name": "Tantara: Chậm Mà Mãnh Liệt",
+    "slug": "tantara",
+    "origin_name": "Tantara",
+    "alternative_names": [
+     "慢慢地，强烈地",
+     "缓慢而强大",
+     "쇼비지니스",
+     "Cheoncheonhi gangnyeolhage",
+     "Тантара",
+     "คนบันเทิงเริงฝัน",
+     "慢慢地，強烈地",
+     "Slowly and Intensely",
+     "천천히 강렬하게"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261219/tantara-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261219/tantara-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": " phút/tập",
+    "episode_current": "Hoàn Tất (22/22)",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     }
+    ],
+    "country": [
+     {
+      "id": "05de95be5fc404da9680bbb3dd8262e6",
+      "name": "Hàn Quốc",
+      "slug": "han-quoc"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 22"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 1,
+   "kind": "films",
+   "title": "Proxies",
+   "film": {
+    "tmdb": {
+     "id": "1623160",
+     "type": "movie",
+     "season": null,
+     "vote_average": 8,
+     "vote_count": 94
+    },
+    "imdb": {
+     "id": "tt38973703",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-12-14T16:41:19.000Z"
+    },
+    "_id": "331238ae71a1f87743368064d7e714d1",
+    "name": "Nhân Danh",
+    "slug": "proxies",
+    "origin_name": "Proxies",
+    "alternative_names": [
+     "Im Namen der Anderen",
+     "Proxies",
+     "Au nom d'un autre",
+     "En nombre de otro",
+     "In nome di altri",
+     "プロクシーズ",
+     "Em Nome de Outro",
+     "타인의 이름으로",
+     "以他之名",
+     "Başkaları Adına",
+     "ตัวตายตัวแทน",
+     "În numele altcuiva",
+     "Στο Όνομα Κάποιου Άλλου",
+     "以他人之名"
+    ],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261214/proxies-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261214/proxies-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "126 phút",
+    "episode_current": "Full",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "2fb53017b3be83cd754a08adab3e916c",
+      "name": "Bí Ẩn",
+      "slug": "bi-an"
+     },
+     {
+      "id": "a7b065b92ad356387ef2e075dee66529",
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+     },
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     }
+    ],
+    "country": [
+     {
+      "id": "8a40abac202ab3659bb98f71f05458d1",
+      "name": "Tây Ban Nha",
+      "slug": "tay-ban-nha"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "kind": "tv",
+   "title": "Gift: Limited Series",
+   "film": {
+    "tmdb": {
+     "id": "302987",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 7,
+     "vote_count": 3
+    },
+    "imdb": {
+     "id": "tt47963072",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-12-21T11:29:24.000Z"
+    },
+    "_id": "f6a3178b13997ac8ac7e7fa3034d68bf",
+    "name": "Năng khiếu",
+    "slug": "gift",
+    "origin_name": "Gift",
+    "alternative_names": [
+     "Gift",
+     "موهبة",
+     "ของขวัญ",
+     "기프트"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261221/gift-thumb-6.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": " phút/tập",
+    "episode_current": "Tập 6",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     }
+    ],
+    "country": [
+     {
+      "id": "05de95be5fc404da9680bbb3dd8262e6",
+      "name": "Hàn Quốc",
+      "slug": "han-quoc"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 06"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "kind": "films",
+   "title": "Spider-Man: Brand New Day",
+   "film": {
+    "tmdb": {
+     "id": "969681",
+     "type": "movie",
+     "season": null,
+     "vote_average": 7.9,
+     "vote_count": 2198
+    },
+    "imdb": {
+     "id": "tt22084616",
+     "vote_average": 8.1,
+     "vote_count": 183571
+    },
+    "modified": {
+     "time": "2026-11-29T04:28:23.000Z"
+    },
+    "_id": "36908cc1066bd4fdd686b4d35de256d2",
+    "name": "Người Nhện: Khởi Đầu Mới",
+    "slug": "nguoi-nhen-khoi-dau-moi",
+    "origin_name": "Spider-Man: Brand New Day",
+    "alternative_names": [
+     "Spider-Man 4",
+     "스파이더맨 4",
+     "Homem-Aranha 4",
+     "ספיידרמן 4",
+     "Человек-паук 4",
+     "មនុស្សពីងពាង: ថ្ងៃថ្មីសន្លាង",
+     "Marvel Studios' Spider-Man: Brand New Day",
+     "蜘蛛侠4",
+     "ສະໄປເດີ-ແມນ: ແບນ ນິວ ເດ",
+     "Hörümçək Adam: Tamamilə Yeni Gün",
+     "স্পাইডার-ম্যান: ব্র্যান্ড নিউ ডে",
+     "სპაიდერმენი: ახალი დღე",
+     "Örümcek Adam 4",
+     "El Hombre-Araña: Un Nuevo Día",
+     "Spider-Man: Καινούργια Μέρα",
+     "ספיידרמן:יום חדש דנדש",
+     "Marvel Studios' Örümcek Adam: Yepyeni Bir Gün",
+     "Человек-паук КВМ 4",
+     "مرد عنکبوتی : روز کاملاً جدید",
+     "اسپایدر من : روز کاملاً جدید",
+     "Spider-Man: Brand New Day"
+    ],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/uploads/movies/20260827/nguoi-nhen-khoi-dau-moi-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20260827/nguoi-nhen-khoi-dau-moi-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": true,
+    "time": "150 phút",
+    "episode_current": "Full",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "0bcf4077916678de9b48c89221fcf8ae",
+      "name": "Khoa Học",
+      "slug": "khoa-hoc"
+     },
+     {
+      "id": "68564911f00849030f9c9c144ea1b931",
+      "name": "Viễn Tưởng",
+      "slug": "vien-tuong"
+     },
+     {
+      "id": "9822be111d2ccc29c7172c78b8af8ff5",
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+     },
+     {
+      "id": "66c78b23908113d478d8d85390a244b4",
+      "name": "Phiêu Lưu",
+      "slug": "phieu-luu"
+     }
+    ],
+    "country": [
+     {
+      "id": "74d9fa92f4dea9ecea8fc2233dc7921a",
+      "name": "Âu Mỹ",
+      "slug": "au-my"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "kind": "tv",
+   "title": "100 Days of Deception: Limited Series",
+   "film": {
+    "tmdb": {
+     "id": "293607",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "imdb": {
+     "id": "tt39201866",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-11-30T07:08:28.000Z"
+    },
+    "_id": "f621ec53febc70f33833d105571dca17",
+    "name": "100 Ngày Lừa Dối",
+    "slug": "100-ngay-lua-doi",
+    "origin_name": "100 Days Of Deception",
+    "alternative_names": [
+     "百日的谎言",
+     "100ilui Geojitmal",
+     "100-il-ui Geo-jit-mal",
+     "Baekilui Geojinmal",
+     "Hundred Days of Lies",
+     "Hundred Days of Deception",
+     "100 Days of Lies",
+     "100일의 거짓말"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261011/100-ngay-lua-doi-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261011/100-ngay-lua-doi-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "74 phút/tập",
+    "episode_current": "Hoàn Tất (16/16)",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "9822be111d2ccc29c7172c78b8af8ff5",
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+     },
+     {
+      "id": "66c78b23908113d478d8d85390a244b4",
+      "name": "Phiêu Lưu",
+      "slug": "phieu-luu"
+     },
+     {
+      "id": "a7b065b92ad356387ef2e075dee66529",
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+     },
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     }
+    ],
+    "country": [
+     {
+      "id": "05de95be5fc404da9680bbb3dd8262e6",
+      "name": "Hàn Quốc",
+      "slug": "han-quoc"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 16"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "kind": "tv",
+   "title": "Special Ops: Lioness: Season 1",
+   "film": {
+    "tmdb": {
+     "id": null,
+     "type": null,
+     "season": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "imdb": {
+     "id": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2024-03-27T23:37:42.000Z"
+    },
+    "_id": "742d3c2a7ceaa6143597415ae49551d0",
+    "name": "Đặc Nhiệm: Sư Tử Cái",
+    "slug": "dac-nhiem-su-tu-cai",
+    "origin_name": "Special Ops: Lioness",
+    "alternative_names": [],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/upload/vod/20240304-1/30f6e96cfdfb077b4d10bfdfcd569909.jpg",
+    "poster_url": "https://phimimg.com/upload/vod/20240304-1/d15999860e9863eb5fb35bf1adc5ab7f.jpg",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "60 phút/tập",
+    "episode_current": "Hoàn Tất (8/8)",
+    "quality": "HD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2023,
+    "category": [
+     {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich",
+      "id": "37a7b38b6184a5ebd3c43015aa20709d"
+     }
+    ],
+    "country": [
+     {
+      "name": "Âu Mỹ",
+      "slug": "au-my",
+      "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 08"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "kind": "films",
+   "title": "Bad Day",
+   "film": {
+    "tmdb": {
+     "id": "1515392",
+     "type": "movie",
+     "season": null,
+     "vote_average": 6.2,
+     "vote_count": 106
+    },
+    "imdb": {
+     "id": "tt37593192",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-12-14T12:23:26.000Z"
+    },
+    "_id": "2d7e9b1ea9c335b810762eba35d2ab36",
+    "name": "Ngày tồi tệ",
+    "slug": "bad-day",
+    "origin_name": "Bad Day",
+    "alternative_names": [
+     "鸟日子的小心愿",
+     "วันซวย",
+     "Bad Day"
+    ],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261214/bad-day-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261214/bad-day-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "103 phút",
+    "episode_current": "Full",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "ba6fd52e5a3aca80eaaf1a3b50a182db",
+      "name": "Hài Hước",
+      "slug": "hai-huoc"
+     }
+    ],
+    "country": [
+     {
+      "id": "233f07690ce8b3c817f2ce39255da545",
+      "name": "Mỹ",
+      "slug": "my"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "kind": "tv",
+   "title": "Special Ops: Lioness: Season 2",
+   "film": {
+    "tmdb": {
+     "id": null,
+     "type": null,
+     "season": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "imdb": {
+     "id": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2024-03-27T23:37:42.000Z"
+    },
+    "_id": "742d3c2a7ceaa6143597415ae49551d0",
+    "name": "Đặc Nhiệm: Sư Tử Cái",
+    "slug": "dac-nhiem-su-tu-cai",
+    "origin_name": "Special Ops: Lioness",
+    "alternative_names": [],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/upload/vod/20240304-1/30f6e96cfdfb077b4d10bfdfcd569909.jpg",
+    "poster_url": "https://phimimg.com/upload/vod/20240304-1/d15999860e9863eb5fb35bf1adc5ab7f.jpg",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "60 phút/tập",
+    "episode_current": "Hoàn Tất (8/8)",
+    "quality": "HD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2023,
+    "category": [
+     {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich",
+      "id": "37a7b38b6184a5ebd3c43015aa20709d"
+     }
+    ],
+    "country": [
+     {
+      "name": "Âu Mỹ",
+      "slug": "au-my",
+      "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 08"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "kind": "films",
+   "title": "V",
+   "film": {
+    "tmdb": {
+     "id": "1432706",
+     "type": "movie",
+     "season": null,
+     "vote_average": 4,
+     "vote_count": 4
+    },
+    "imdb": {
+     "id": "tt29719182",
+     "vote_average": 5.8,
+     "vote_count": 61
+    },
+    "modified": {
+     "time": "2026-12-25T11:37:49.000Z"
+    },
+    "_id": "5fd3e3235e05ba3a810f788ef4190422",
+    "name": "Chôn vùi ác quỷ",
+    "slug": "bury-the-devil",
+    "origin_name": "Bury the Devil",
+    "alternative_names": [
+     "Bury the Devil"
+    ],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261224/bury-the-devil-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261224/bury-the-devil-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "84 phút",
+    "episode_current": "Full",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "4db8d7d4b9873981e3eeb76d02997d58",
+      "name": "Kinh Dị",
+      "slug": "kinh-di"
+     },
+     {
+      "id": "a7b065b92ad356387ef2e075dee66529",
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+     }
+    ],
+    "country": [
+     {
+      "id": "445d337b5cd5de476f99333df6b0c2a7",
+      "name": "Canada",
+      "slug": "canada"
+     },
+     {
+      "id": "233f07690ce8b3c817f2ce39255da545",
+      "name": "Mỹ",
+      "slug": "my"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "kind": "tv",
+   "title": "Doctor X: Mafia in White: Limited Series",
+   "film": {
+    "tmdb": {
+     "id": "293610",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 9,
+     "vote_count": 2
+    },
+    "imdb": {
+     "id": "tt39328047",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-11-16T11:15:53.000Z"
+    },
+    "_id": "71ec779093d8834cb2568cb676fc4482",
+    "name": "Bác Sĩ X",
+    "slug": "bac-si-x",
+    "origin_name": "Doctor X: Mafia in White",
+    "alternative_names": [
+     "Doctor X：白色黑手党时代",
+     "ドクターX",
+     "닥터X",
+     "Doctor X",
+     "닥터X: 하얀 마피아의 시대"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261010/bac-si-x-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261010/bac-si-x-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "66 phút/tập",
+    "episode_current": "Hoàn Tất (12/12)",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "2fb53017b3be83cd754a08adab3e916c",
+      "name": "Bí Ẩn",
+      "slug": "bi-an"
+     },
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     },
+     {
+      "id": "7a035ac0b37f5854f0f6979260899c90",
+      "name": "Hình Sự",
+      "slug": "hinh-su"
+     },
+     {
+      "id": "a7b065b92ad356387ef2e075dee66529",
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+     }
+    ],
+    "country": [
+     {
+      "id": "05de95be5fc404da9680bbb3dd8262e6",
+      "name": "Hàn Quốc",
+      "slug": "han-quoc"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 12"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "kind": "films",
+   "title": "Insidious: Out of the Further",
+   "film": {
+    "tmdb": {
+     "id": "1291595",
+     "type": "movie",
+     "season": null,
+     "vote_average": 6.6,
+     "vote_count": 204
+    },
+    "imdb": {
+     "id": "tt32393988",
+     "vote_average": 6.2,
+     "vote_count": 13228
+    },
+    "modified": {
+     "time": "2026-10-07T00:41:17.000Z"
+    },
+    "_id": "46ba00d0f27a46ad923ce28d13e214ee",
+    "name": "Quỷ Quyệt: Ranh Giới Vô Định",
+    "slug": "quy-quyet-ranh-gioi-vo-dinh",
+    "origin_name": "Insidious: Out of the Further",
+    "alternative_names": [
+     "Insidious 6",
+     "인시디어스 6",
+     "Insidious: The Bleeding World",
+     "Insidieux: hors du plus loin",
+     "Insidious: Jsou mezi námi",
+     "Sobrenatural: Agora Entre Nós",
+     "Insidious - Fuori dall'altrove",
+     "La noche del demonio: Están entre nosotros",
+     "Insidious: Fuera del Más Allá",
+     "Astralna Podmuklost: Izvan Daljine",
+     "Sobrenatural 6",
+     "วิญญาณตามติด หลุดจากนรก",
+     "Naznaczony: Wyjście z mrocznego wymiaru",
+     "Insidious: Έξω από το Απώτερο",
+     "Insidious: Out of the Further"
+    ],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261007/quy-quyet-ranh-gioi-vo-dinh-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261007/quy-quyet-ranh-gioi-vo-dinh-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": true,
+    "time": "106 phút",
+    "episode_current": "Full",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "4db8d7d4b9873981e3eeb76d02997d58",
+      "name": "Kinh Dị",
+      "slug": "kinh-di"
+     },
+     {
+      "id": "a7b065b92ad356387ef2e075dee66529",
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+     }
+    ],
+    "country": [
+     {
+      "id": "74d9fa92f4dea9ecea8fc2233dc7921a",
+      "name": "Âu Mỹ",
+      "slug": "au-my"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "kind": "tv",
+   "title": "Can This Love Be Translated?: Limited Series",
+   "film": {
+    "tmdb": {
+     "id": "229891",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 8.4,
+     "vote_count": 139
+    },
+    "imdb": {
+     "id": "tt30293074",
+     "vote_average": 0,
+     "vote_count": 6266
+    },
+    "modified": {
+     "time": "2026-01-16T17:11:18.000Z"
+    },
+    "_id": "e082709f3e06a243b4722c670f8edcdf",
+    "name": "Tiếng Yêu Này, Anh Dịch Được Không?",
+    "slug": "tieng-yeu-nay-anh-dich-duoc-khong",
+    "origin_name": "Can This Love Be Translated?",
+    "alternative_names": [
+     "爱情怎么翻译？",
+     "이 사랑이 통역되나요?",
+     "Yi Sarang Tongyeok Dwenayo?",
+     "I Sarang Tongyeok Doenayo?",
+     "[이사랑 통역되나요？]",
+     "Чи можна перекласти цю любов?",
+     "Can This Love Be Translated?",
+     "Can You Interpret This Love?",
+     "Can This Love Be Interpreted?",
+     "Can Love Be Interpreted?",
+     "Can This Love Be Translated",
+     "이 사랑 통역 되나요?"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/upload/vod/20260116-1/92ad3288f61736574a2a2dd3c4ee5df1.jpg",
+    "poster_url": "https://phimimg.com/upload/vod/20260116-1/8b1201713adc08736e33e45ab1c1f2e4.jpg",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "62 phút/tập",
+    "episode_current": "Hoàn Tất (12/12)",
+    "quality": "FHD",
+    "lang": "Vietsub + Lồng Tiếng",
+    "lang_key": [
+     "vs",
+     "lt"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich",
+      "id": "37a7b38b6184a5ebd3c43015aa20709d"
+     },
+     {
+      "name": "Hài Hước",
+      "slug": "hai-huoc",
+      "id": "ba6fd52e5a3aca80eaaf1a3b50a182db"
+     },
+     {
+      "name": "Tình Cảm",
+      "slug": "tinh-cam",
+      "id": "bb2b4b030608ca5984c8dd0770f5b40b"
+     },
+     {
+      "name": "Tâm Lý",
+      "slug": "tam-ly",
+      "id": "a7b065b92ad356387ef2e075dee66529"
+     }
+    ],
+    "country": [
+     {
+      "name": "Hàn Quốc",
+      "slug": "han-quoc",
+      "id": "05de95be5fc404da9680bbb3dd8262e6"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 12"
+     },
+     {
+      "server_name": "Lồng Tiếng",
+      "is_ai": false,
+      "name": "Tập 12"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "kind": "films",
+   "title": "Dune",
+   "film": {
+    "tmdb": {
+     "id": null,
+     "type": null,
+     "season": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "imdb": {
+     "id": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2023-09-18T12:54:42.000Z"
+    },
+    "_id": "c52f1bd66cc19d05628bd8bf27af3ad6",
+    "name": "Hành Tinh Cát",
+    "slug": "hanh-tinh-cat",
+    "origin_name": "Dune",
+    "alternative_names": [],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/upload/vod/20230918-1/8e17e494da77ad4161d26c078c9253ce.jpg",
+    "poster_url": "https://phimimg.com/upload/vod/20230918-1/c457097a5a6ed3c81eabd9901b542bbb.jpg",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "155 phút",
+    "episode_current": "Full",
+    "quality": "HD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2021,
+    "category": [
+     {
+      "name": "Khoa Học",
+      "slug": "khoa-hoc",
+      "id": "0bcf4077916678de9b48c89221fcf8ae"
+     },
+     {
+      "name": "Viễn Tưởng",
+      "slug": "vien-tuong",
+      "id": "68564911f00849030f9c9c144ea1b931"
+     },
+     {
+      "name": "Âm Nhạc",
+      "slug": "am-nhac",
+      "id": "252e74b4c832ddb4233d7499f5ed122e"
+     }
+    ],
+    "country": [
+     {
+      "name": "Âu Mỹ",
+      "slug": "au-my",
+      "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "kind": "tv",
+   "title": "The Apothecary Diaries: Season 3",
+   "film": {
+    "tmdb": {
+     "id": "220542",
+     "type": "tv",
+     "season": 3,
+     "vote_average": 8.7,
+     "vote_count": 735
+    },
+    "imdb": {
+     "id": "tt26743760",
+     "vote_average": 8.6,
+     "vote_count": 28453
+    },
+    "modified": {
+     "time": "2026-12-19T10:48:01.000Z"
+    },
+    "_id": "f1866ba310e552c4ce66dabd2a92617b",
+    "name": "Dược Sư Tự Sự ( Phần 3 )",
+    "slug": "duoc-su-tu-su-phan-3",
+    "origin_name": "The Apothecary Diaries",
+    "alternative_names": [
+     "Diários de uma Apotecária",
+     "药屋少女的呢喃",
+     "Zápisky lékárnice",
+     "Deníky Apatykářky",
+     "The Apothecary Diaries",
+     "Les Carnets de l'apothicaire",
+     "药师少女的独语",
+     "خاطرات دختر داروساز",
+     "خاطرات داروساز",
+     "خاطرات پزشک دختر",
+     "Kusuriya no Hitorigoto",
+     "Kusuriya no Hitorigoto 2nd Season",
+     "薬屋のひとりごと(第3期)",
+     "Записки аптекаря",
+     "Монолог фармацевта",
+     "Щоденник аптекарки",
+     "Монолог травниці",
+     "Apothecary's Soliloquy",
+     "薬屋のひとりごと"
+    ],
+    "type": "hoathinh",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261219/duoc-su-tu-su-phan-3-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261219/duoc-su-tu-su-phan-3-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "23 phút/tập",
+    "episode_current": "Tập 12",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "d9983d88d8929b1d9f767884e2999e27",
+      "name": "Hoạt Hình",
+      "slug": "hoat-hinh"
+     },
+     {
+      "id": "2fb53017b3be83cd754a08adab3e916c",
+      "name": "Bí Ẩn",
+      "slug": "bi-an"
+     },
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     }
+    ],
+    "country": [
+     {
+      "id": "d4097fbffa8f7149a61281437171eb83",
+      "name": "Nhật Bản",
+      "slug": "nhat-ban"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 12"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "kind": "films",
+   "title": "Bunny!",
+   "film": {
+    "tmdb": {
+     "id": "1528577",
+     "type": "movie",
+     "season": null,
+     "vote_average": 7,
+     "vote_count": 1
+    },
+    "imdb": {
+     "id": "tt38934698",
+     "vote_average": 5.9,
+     "vote_count": 49
+    },
+    "modified": {
+     "time": "2026-06-01T01:25:37.000Z"
+    },
+    "_id": "ed5b3698e25bc1b85b239a4cea69f48b",
+    "name": "Thỏ Ơi!!",
+    "slug": "tho-oi",
+    "origin_name": "Bunny!!",
+    "alternative_names": [
+     "Thỏ Ơi!!"
+    ],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/upload/vod/20260601-1/a93bfd52980655de0571d55d9c9f2440.jpg",
+    "poster_url": "https://phimimg.com/upload/vod/20260601-1/034afe4d9f1198904977bb7cd8297a56.jpg",
+    "sub_docquyen": false,
+    "chieurap": true,
+    "time": "127 phút",
+    "episode_current": "Full",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "name": "Tình Cảm",
+      "slug": "tinh-cam",
+      "id": "bb2b4b030608ca5984c8dd0770f5b40b"
+     },
+     {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich",
+      "id": "37a7b38b6184a5ebd3c43015aa20709d"
+     },
+     {
+      "name": "Tâm Lý",
+      "slug": "tam-ly",
+      "id": "a7b065b92ad356387ef2e075dee66529"
+     }
+    ],
+    "country": [
+     {
+      "name": "Việt Nam",
+      "slug": "viet-nam",
+      "id": "f6ce1ae8b39af9d38d653b8a0890adb8"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "kind": "tv",
+   "title": "Dead-End Job: Limited Series",
+   "film": {
+    "tmdb": {
+     "id": "289517",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 7.6,
+     "vote_count": 8
+    },
+    "imdb": {
+     "id": "tt36458668",
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2026-10-31T07:58:00.000Z"
+    },
+    "_id": "abfb4a09f2fb270b986e1267ab3fe58a",
+    "name": "Việc Ma, Lương Quái",
+    "slug": "viec-ma-luong-quai",
+    "origin_name": "Dead-End Job",
+    "alternative_names": [
+     "甜蜜兼职",
+     "Un job mortel",
+     "Идеальная работа",
+     "وظيفة الكوابيس",
+     "งานสนุก จะตาย",
+     "Dead End Job",
+     "꿀알바"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261031/viec-ma-luong-quai-thumb.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261031/viec-ma-luong-quai-poster.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "44 phút/tập",
+    "episode_current": "Hoàn Tất (8/8)",
+    "quality": "FHD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2026,
+    "category": [
+     {
+      "id": "2fb53017b3be83cd754a08adab3e916c",
+      "name": "Bí Ẩn",
+      "slug": "bi-an"
+     },
+     {
+      "id": "0bcf4077916678de9b48c89221fcf8ae",
+      "name": "Khoa Học",
+      "slug": "khoa-hoc"
+     },
+     {
+      "id": "68564911f00849030f9c9c144ea1b931",
+      "name": "Viễn Tưởng",
+      "slug": "vien-tuong"
+     },
+     {
+      "id": "a7b065b92ad356387ef2e075dee66529",
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+     }
+    ],
+    "country": [
+     {
+      "id": "05de95be5fc404da9680bbb3dd8262e6",
+      "name": "Hàn Quốc",
+      "slug": "han-quoc"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 08"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "kind": "tv",
+   "title": "From: Season 1",
+   "film": {
+    "tmdb": {
+     "id": "124364",
+     "type": "tv",
+     "season": 1,
+     "vote_average": 8.5,
+     "vote_count": 4499
+    },
+    "imdb": {
+     "id": "tt9813792",
+     "vote_average": 7.7,
+     "vote_count": 215480
+    },
+    "modified": {
+     "time": "2026-12-05T12:22:06.000Z"
+    },
+    "_id": "c9fef0f5571c58ecd8c845e3b0f4b7f7",
+    "name": "Hồi Chuông Lạ",
+    "slug": "hoi-chuong-la",
+    "origin_name": "FROM",
+    "alternative_names": [
+     "梦魇绝镇",
+     "Origen",
+     "מבחוץ",
+     "המקום",
+     "منشا",
+     "از سوی",
+     "فرام",
+     "フロム 閉ざされた街",
+     "مِنْ",
+     "بلدة الضياع",
+     "FROM"
+    ],
+    "type": "series",
+    "thumb_url": "https://phimimg.com/uploads/movies/20261205/hoi-chuong-la-thumb-3.webp",
+    "poster_url": "https://phimimg.com/uploads/movies/20261205/hoi-chuong-la-poster-3.webp",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "50 phút/tập",
+    "episode_current": "Tập 30",
+    "quality": "HD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2022,
+    "category": [
+     {
+      "id": "2fb53017b3be83cd754a08adab3e916c",
+      "name": "Bí Ẩn",
+      "slug": "bi-an"
+     },
+     {
+      "id": "37a7b38b6184a5ebd3c43015aa20709d",
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+     },
+     {
+      "id": "0bcf4077916678de9b48c89221fcf8ae",
+      "name": "Khoa Học",
+      "slug": "khoa-hoc"
+     },
+     {
+      "id": "68564911f00849030f9c9c144ea1b931",
+      "name": "Viễn Tưởng",
+      "slug": "vien-tuong"
+     }
+    ],
+    "country": [
+     {
+      "id": "233f07690ce8b3c817f2ce39255da545",
+      "name": "Mỹ",
+      "slug": "my"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Tập 30"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "kind": "films",
+   "title": "Nobody",
+   "film": {
+    "tmdb": {
+     "id": null,
+     "type": null,
+     "season": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "imdb": {
+     "id": null,
+     "vote_average": 0,
+     "vote_count": 0
+    },
+    "modified": {
+     "time": "2023-10-21T23:24:37.000Z"
+    },
+    "_id": "f976b57bb9dd27aa2e7e7df2825893a6",
+    "name": "Kẻ Vô Danh",
+    "slug": "ke-vo-danh",
+    "origin_name": "Nobody",
+    "alternative_names": [],
+    "type": "single",
+    "thumb_url": "https://phimimg.com/upload/vod/20231020-1/614838a02a0d92a66a2f873a006929cb.jpg",
+    "poster_url": "https://phimimg.com/upload/vod/20231020-1/a828fce1bf0c933ed994c2846e2eee79.jpg",
+    "sub_docquyen": false,
+    "chieurap": false,
+    "time": "92 phút",
+    "episode_current": "Full",
+    "quality": "HD",
+    "lang": "Vietsub",
+    "lang_key": [
+     "vs"
+    ],
+    "year": 2021,
+    "category": [
+     {
+      "name": "Hành Động",
+      "slug": "hanh-dong",
+      "id": "9822be111d2ccc29c7172c78b8af8ff5"
+     },
+     {
+      "name": "Hình Sự",
+      "slug": "hinh-su",
+      "id": "7a035ac0b37f5854f0f6979260899c90"
+     },
+     {
+      "name": "Tâm Lý",
+      "slug": "tam-ly",
+      "id": "a7b065b92ad356387ef2e075dee66529"
+     }
+    ],
+    "country": [
+     {
+      "name": "Âu Mỹ",
+      "slug": "au-my",
+      "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+     }
+    ],
+    "last_episodes": [
+     {
+      "server_name": "Vietsub",
+      "is_ai": false,
+      "name": "Full"
+     }
+    ]
+   }
+  }
+ ]
+}
